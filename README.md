@@ -1,271 +1,220 @@
-# MIRA STUDIO
-### 3D Animated Video Production Project
+MIRA STUDIO
 
-Mira Studio is an independent 3D animation and visual storytelling
-project focused on cinematic educational videos, narration-based
-stories, and animated visual experiences.
+Cinematic 3D Animation & Visual Storytelling
 
-The project follows Mira, the main female narrator, in a fictional
-modern town called Altara.
+Mira Studio is a 3D animation production project focused on cinematic visual storytelling, expressive characters, and immersive environments.
+
+The project follows Mira, the main female narrator, within the fictional modern town of Altara.
 
 ---
 
-# 01. PROJECT VISION
+PROJECT IDENTITY
 
-Build a complete 3D animated video production environment with:
+Mira Studio combines stylized 3D animation, cinematic composition, and character-driven storytelling to create visually engaging narrated videos.
 
-- Consistent and recognizable characters.
-- Expressive facial animation and natural body movement.
-- Cinematic camera direction and composition.
-- Detailed, believable 3D environments.
-- Narrative-driven visual storytelling.
-- Professional sound design and editing.
-- Reusable character and environment assets.
+Every scene is designed with attention to character consistency, believable movement, environmental detail, and visual continuity.
 
-The goal is to create videos that feel like carefully directed
-animated productions, not static presentations with moving images.
+Creative Direction
 
-## Production Target
-
-| Category | Target |
-|---|---|
-| Resolution | 1920 × 1080 |
-| Aspect Ratio | 16:9 |
-| Visual Style | Detailed Stylized 3D |
-| Character Style | Semi-realistic Anime / 2.5D influence |
-| Camera | Cinematic |
-| Animation | Dynamic and expressive |
-| Rendering | High-quality, optimized |
-| Narration | External MP3 |
-| Language | Indonesian (primary) |
+- Detailed stylized 3D.
+- Semi-realistic anime / 2.5D influence.
+- Cinematic visual presentation.
+- Expressive character animation.
+- Believable anatomy and body mechanics.
+- Detailed, human-scale environments.
+- Consistent visual identity across scenes.
 
 ---
 
-# 02. VISUAL DIRECTION
+VIDEO FORMAT
 
-The visual identity combines:
+Specification| Standard
+Aspect Ratio| 9:16
+Resolution| 1080 × 1920 px
+Orientation| Vertical
+Visual Format| Stylized 3D Animation
+Camera Direction| Cinematic
+Main Character| Mira
+Main Setting| Altara
 
-- Detailed stylized 3D rendering.
-- Semi-realistic anime facial proportions.
-- Believable skin shading and materials.
-- Cinematic lighting.
-- Natural anatomy and movement.
-- Realistic environmental scale.
-- Carefully composed camera angles.
+All video compositions follow the vertical 9:16 format.
 
-## Camera Language
-
-Camera direction should support the story.
-
-Possible approaches:
-
-- Cinematic wide shots.
-- Medium character shots.
-- Close-up expressions.
-- Over-the-shoulder shots.
-- Dynamic tracking shots.
-- Documentary and news-style camera angles.
-- First-person POV when appropriate.
-
-Camera movement must feel intentional and connected to the scene.
-
-Avoid miniature-looking environments and static camera composition
-when the scene requires movement.
+Character framing, camera positioning, environment composition, and visual elements are designed specifically for vertical viewing.
 
 ---
 
-# 03. MAIN CHARACTER — MIRA
+MAIN CHARACTER — MIRA
 
-Mira is the primary narrator and central character of the project.
+Mira is the central character and primary female narrator of Mira Studio.
 
-Her visual identity must remain consistent across all scenes,
-outfits, expressions, and camera angles.
+Her visual identity is maintained consistently across scenes, outfits, expressions, and animation sequences.
 
-## Character Identity
+Signature Appearance
 
-- Name: Mira
-- Role: Main narrator
-- Hair: Dark chocolate brown
-- Hairstyle: Shoulder-length bob
-- Parting: Center part
-- Bangs: Curtain bangs
-- Hair ends: Slightly curved inward
+- Shoulder-length dark chocolate brown bob hairstyle.
+- Center-parted hairstyle.
+- Curtain bangs.
+- Hair ends naturally curved inward.
+- Consistent facial identity.
+- Natural expressions and believable proportions.
 
-The approved Master Character Identity Sheet is the primary
-visual reference for her appearance.
+Official Outfit Collection
 
-## Outfit Collection
+Outfit 01
 
-### Outfit 01 — Casual
+- Black fitted short-sleeve T-shirt.
+- Wide-leg trousers with black-and-white elephant motifs.
+- Ivory slide sandals.
 
-- Black fitted short-sleeve crew-neck T-shirt.
-- Wide-leg trousers with black and white elephant motifs.
-- Ivory/off-white slide sandals.
-- No bag.
+Outfit 02
 
-### Outfit 02 — Smart Casual
-
-- White/off-white long-sleeve button-up shirt.
-- Thin vertical black pinstripes.
+- Off-white long-sleeve button-up shirt.
+- Thin black vertical pinstripes.
 - Black mini skirt.
 - Black strappy heels.
-- No bag.
 
-### Outfit 03 — Soft Casual
+Outfit 03
 
 - Soft pink cardigan.
-- Ivory/white inner top.
+- Ivory inner top.
 - Light blue wide-leg jeans.
 - White chunky sneakers.
-- No bag.
 
-## Character Reference Assets
+No bags or additional accessories are included in these official outfit designs.
 
-The following reference materials have been designed:
+Character Reference Standards
 
-1. Master Character Identity Sheet.
-2. Full-body 360° Turnaround Sheet.
-3. Facial Expression Sheet.
-4. Pose and Gesture Sheet.
+Mira's visual identity is represented through:
 
-These references must be used together to preserve character
-identity, anatomy, proportions, and visual consistency.
+- Master Character Identity Sheet.
+- 360° Character Turnaround.
+- Facial Expression Sheet.
+- Pose and Gesture Sheet.
+- Official Outfit References.
+
+These references serve as the visual authority for character consistency.
 
 ---
 
-# 04. WORLD DESIGN — ALTARA
+WORLD — ALTARA
 
-Altara is the fictional modern town where Mira's world exists.
+Altara is a fictional modern town that serves as the primary setting for Mira's stories and activities.
 
-The environment should feel like a believable, inhabited town
-with consistent architecture, scale, lighting, and geography.
+The town combines residential areas, urban spaces, commercial facilities, public infrastructure, and natural environments.
 
-## Main Districts
+Districts
 
-### 01. Residential District
-Houses, residential streets, gardens, and neighborhood spaces.
+1. Residential District.
+2. Urban District.
+3. Commercial District.
+4. Education District.
+5. Public & Civic District.
+6. Nature & Recreation District.
 
-### 02. Urban District
-Modern streets, public spaces, urban architecture, and city activity.
+Interior Locations
 
-### 03. Commercial District
-Shops, restaurants, cafés, offices, and business spaces.
-
-### 04. Education District
-Schools, educational buildings, libraries, and learning spaces.
-
-### 05. Public & Civic District
-Government buildings, public facilities, and community spaces.
-
-### 06. Nature & Recreation
-Parks, green spaces, recreational areas, and outdoor environments.
-
-## Interior Locations
-
-Planned recurring interior environments:
-
-- Mira's bedroom.
-- Mira's studio/workspace.
-- Living room.
+- Mira's Bedroom.
+- Living Room.
 - Kitchen.
-- Café.
+- Studio / Workspace.
+- Cafe.
 - Library.
 
-## Environment Direction
+Environmental Identity
 
-- Human-scale architecture.
+Altara follows a detailed stylized 3D visual direction.
+
+Its environments emphasize:
+
+- Believable human scale.
+- Coherent architecture.
 - Detailed materials and textures.
-- Believable environmental lighting.
-- Consistent architectural identity.
-- Cinematic composition.
-- Reusable environment assets.
-
-Altara currently exists as a world-design concept.
-Its actual 3D environments still need to be created.
+- Physically consistent lighting.
+- Natural shadows and reflections.
+- Cinematic environmental composition.
+- Visual continuity between locations.
 
 ---
 
-# 05. AUDIO & NARRATION
+ANIMATION & CINEMATOGRAPHY
 
-Narration is supplied externally by the project owner.
+Animation and camera direction follow cinematic visual storytelling principles.
 
-Input materials:
+Character Animation
 
+- Natural walking and idle movements.
+- Believable body mechanics.
+- Expressive facial animation.
+- Natural hand gestures.
+- Fluid transitions between poses.
+- Convincing interaction with objects and environments.
+
+Camera Language
+
+Camera techniques include:
+
+- Wide establishing shots.
+- Medium shots.
+- Close-ups.
+- Tracking shots.
+- Over-the-shoulder shots.
+- Character point-of-view shots.
+- Documentary-style camera angles.
+- News-style camera angles.
+
+Camera movement and framing must serve the scene's narrative purpose.
+
+---
+
+AUDIO & NARRATION
+
+Mira Studio uses externally supplied narration audio.
+
+The production audio consists of:
+
+- Supplied MP3 voiceover.
 - Narration text.
-- MP3 voiceover.
+- Supporting sound effects.
+- Environmental ambience.
+- Transition sounds.
 
-The production system must use the supplied narration as the
-primary timing reference for the animation.
+Narration timing is synchronized with the visual sequence.
 
-## Audio Rules
-
-- Do not generate replacement narration.
-- Synchronize scenes with the supplied voiceover.
-- Add supporting sound effects where appropriate.
-- Use ambience to establish atmosphere.
-- Use transition sounds when they improve continuity.
-- Avoid unnecessary or excessive sound effects.
+The original supplied narration remains the primary voice track. Sound effects and ambience complement the narration without overpowering it.
 
 ---
 
-# 06. PRODUCTION PIPELINE
+PRODUCTION WORKFLOW
 
-The intended production workflow:
+The production process follows a consistent sequence:
 
-1. Script and narration preparation.
-2. Audio analysis and timing.
-3. Scene breakdown.
-4. Storyboard and visual planning.
-5. Character and environment preparation.
-6. Scene construction.
-7. Character animation.
-8. Camera direction.
-9. Lighting and rendering.
-10. Sound design.
-11. Video editing.
-12. Final quality control and export.
-
-Each production stage should use reusable assets and documented
-settings whenever possible.
+1. Narration and audio preparation.
+2. Narrative breakdown and scene segmentation.
+3. Storyboard and visual direction.
+4. Character and environment selection.
+5. Camera and animation direction.
+6. Scene production and animation.
+7. Voiceover synchronization.
+8. Sound design.
+9. Video editing and quality review.
+10. Final rendering.
 
 ---
 
-# 07. PROJECT STRUCTURE
-
-Planned repository structure:
+PROJECT STRUCTURE
 
 mira-studio/
 │
 ├── README.md
 │
 ├── docs/
-│   ├── PROJECT_OVERVIEW.md
-│   ├── CHARACTER_MIRA.md
-│   ├── WORLD_ALTARA.md
-│   ├── VISUAL_DIRECTION.md
-│   └── PRODUCTION_PIPELINE.md
 │
 ├── assets/
 │   ├── characters/
 │   │   └── mira/
-│   │       ├── identity/
-│   │       ├── turnaround/
-│   │       ├── expressions/
-│   │       ├── poses/
-│   │       └── outfits/
-│   │
 │   ├── environments/
 │   │   └── altara/
-│   │       ├── residential/
-│   │       ├── urban/
-│   │       ├── commercial/
-│   │       ├── education/
-│   │       ├── civic/
-│   │       └── recreation/
-│   │
 │   ├── audio/
-│   ├── textures/
-│   ├── materials/
 │   └── references/
 │
 ├── projects/
@@ -279,58 +228,19 @@ mira-studio/
 
 ---
 
-# 08. DEVELOPMENT PRINCIPLES
+PRODUCTION PRINCIPLES
 
-1. Character consistency is mandatory.
-2. Visual references take priority over unapproved assumptions.
-3. Natural anatomy and movement are essential.
-4. Camera direction must serve the narrative.
-5. Environments must maintain believable scale.
-6. Assets should be reusable across episodes.
-7. Production should be optimized for 1080p output.
-8. Every major system should be modular and maintainable.
-9. Unconfirmed character specifications must remain marked TBD.
-10. Do not silently change approved character designs.
+1. Preserve character identity and visual consistency.
+2. Follow approved character and outfit references.
+3. Maintain believable anatomy and physical movement.
+4. Compose every primary video scene in vertical 9:16.
+5. Maintain coherent lighting, shadows, and material properties.
+6. Use cinematic camera language with intentional framing.
+7. Prioritize visual quality and efficient rendering performance.
+8. Maintain continuity across characters, environments, and scenes.
 
 ---
 
-# 09. CURRENT PROJECT STATUS
+MIRA STUDIO
 
-| Component | Status |
-|---|---|
-| Main concept | Defined |
-| Visual direction | Defined |
-| Mira identity | Approved |
-| Mira outfit collection | Approved |
-| 360° turnaround | Designed |
-| Expression sheet | Designed |
-| Pose & gesture sheet | Designed |
-| Altara world concept | Defined |
-| Altara 3D environments | Pending |
-| Character 3D model | Pending |
-| Animation system | Pending |
-| Camera system | Pending |
-| Audio synchronization | Pending |
-| Production pipeline implementation | Pending |
-
----
-
-# 10. PROJECT PHILOSOPHY
-
-Mira Studio is designed as a reusable animated production studio,
-not a one-off animation.
-
-Characters, environments, animation systems, camera setups,
-and production tools should be developed in a way that allows
-future episodes to be produced consistently and efficiently.
-
-The long-term goal is to build a complete animated world
-with recurring characters, locations, and stories.
-
----
-
-**Project:** Mira Studio  
-**Main Character:** Mira  
-**World:** Altara  
-**Production:** 3D Animated Video  
-**Repository:** Aethryx-001/mira-studio
+Build the world. Bring the characters to life. Tell the story.
